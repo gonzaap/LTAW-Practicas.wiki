@@ -1,4 +1,4 @@
-# Wiki de la página principal-
+# Índice de pŕacticas
 
 
 
