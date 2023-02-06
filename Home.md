@@ -15,6 +15,9 @@
 
 # Curriculum.
 
+* Nombre: Gonzalo Acedo Panizo
+* 
+
 # Equipo.
 
 |        CPU        |   Procesador |    RAM    | SSD  |      Tarjeta gráfica      |
