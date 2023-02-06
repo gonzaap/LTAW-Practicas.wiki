@@ -5,13 +5,13 @@
 
 ## Índice.
 
-> Currículum vitae.
+### Currículum vitae.
 
-> Equipo.
+### Equipo.
 
-> Descripción técnica.
+### Descripción técnica.
 
-> Licencia.
+### Licencia.
 
 
 
