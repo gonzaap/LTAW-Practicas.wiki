@@ -3,7 +3,7 @@
 
 > Bienvenido a la wiki de LTAW de Gonzalo Acedo Panizo.
 
-## Índice.
+# Índice.
 
 ### Currículum vitae.
 
