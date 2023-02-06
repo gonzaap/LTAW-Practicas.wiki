@@ -1,6 +1,6 @@
 # Índice de pŕacticas
 
-
+[Página principal](https://github.com/gonzaap/LTAW-Practicas/wiki)
 
 ## Documentación.
 
