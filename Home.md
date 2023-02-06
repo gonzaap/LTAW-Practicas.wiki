@@ -15,12 +15,12 @@
 
 
 
-## Curriculum.
+# Curriculum.
 
-## Equipo.
+# Equipo.
 
-## Descripción técnica.
+# Descripción técnica.
 
-## Licencia.
+# Licencia.
 
 ![](https://github.com/gonzaap/LTAW-Practicas/blob/main/P0/licencia.png?raw=true)
