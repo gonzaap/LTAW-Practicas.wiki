@@ -15,7 +15,7 @@
 
 # Curriculum.
 
-* **Nombre:** Gonzalo Acedo Panizo.
+* **Nombre:** Gonzalo Acebo Pansuizo.
 * **Fecha de nacimiento:** Ni me acuerdo xd.
 * **Dirección:** Algún lugar de la Mancha cuyo nombre no quiero acordarme.
 
