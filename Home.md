@@ -1,6 +1,4 @@
 
-# Página principal.
-
 > Bienvenido a la wiki de **LTAW** de **Gonzalo Acedo Panizo**.
 
 # Índice.
