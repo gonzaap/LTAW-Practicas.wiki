@@ -15,8 +15,10 @@
 
 # Curriculum.
 
-* Nombre: Gonzalo Acedo Panizo
-* 
+* **Nombre:** Gonzalo Acedo Panizo.
+* **Fecha de nacimiento:** Ni me acuerdo xd.
+* **Dirección:** Algún lugar de la Mancha cuyo nombre no quiero acordarme.
+
 
 # Equipo.
 
