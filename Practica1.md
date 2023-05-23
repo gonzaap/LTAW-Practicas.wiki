@@ -9,6 +9,8 @@ Debemos acceder al puerto 9000 de nuestra máquina en el navegador, tal y como n
 
 Una vez en este punto, ya podemos navegar por la página web.
 Para acceder a los distintos productos, sólo debemos pulsar en la imagen del cual queremos acceder.
+Así mismo también se ha establecido otra página con un carrito, aunque no es funcional.
+Se han establecido botones de acceso a las distintas páginas mencionadas en todas las páginas dinámicas, productos, usuarios, etc.
 
 # Autor
 Gonzalo Acedo Panizo
