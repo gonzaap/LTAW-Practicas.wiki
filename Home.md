@@ -33,6 +33,6 @@
 ![](https://github.com/gonzaap/LTAW-Practicas/blob/main/P0/licencia.png?raw=true)
 
 # Enlaces importantes
-> Wiki de prácticas del profesor a cargo: Juan González (Obijuan):
+> Wiki de prácticas del profesor a cargo: **Juan González** (*Obijuan*):
 
 https://github.com/myTeachingURJC/2022-2023-LTAW/wiki
