@@ -1,6 +1,9 @@
-
+![](https://github.com/gonzaap/LTAW-Practicas/blob/main/P0/FONDOWIKI.PNG)
 > Bienvenido a la wiki de **LTAW** de **Gonzalo Acedo Panizo**.
-![](https://drive.google.com/file/d/1nDAvuuyCClzNYT-TUY7PG9KLIMBS_dcz/view)
+
+> Usted se encuentra en la **página principal**.
+
+
 
 # Índice.
 
