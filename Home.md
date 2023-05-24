@@ -1,6 +1,6 @@
 
 > Bienvenido a la wiki de **LTAW** de **Gonzalo Acedo Panizo**.
-![](https://drive.google.com/file/d/1nDAvuuyCClzNYT-TUY7PG9KLIMBS_dcz/view?usp=drive_link)
+![](https://drive.google.com/file/d/1nDAvuuyCClzNYT-TUY7PG9KLIMBS_dcz/view)
 
 # Índice.
 
